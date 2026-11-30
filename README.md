@@ -1,4 +1,3 @@
-# Rattventskalender mit Remi und Lilo
+# Rattenexpress nach Kaster
 
-- Rattenexpress nach Kaster: `/` (Testmodus: `#test`)
-- Rattenvilla: `/villa/` (Testmodus: `#test`)
+Rattventskalender mit Remi und Lilo.
